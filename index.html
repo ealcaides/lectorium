@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Lectorium</title>
+
+<!-- configuración responsive -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- estilos CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ONBOARDING / INICIO -->
+<section id="onboarding">
+
+<!-- cabecera onboarding -->
+<header class="header onboarding-header">
+<h1>LECTORIUM</h1>
+</header>
+
+<!-- contenido principal onboarding -->
+<main class="onboarding-content">
+<p>Tu espacio para leer,<br>registrar y compartir</p>
+<button id="startBtn">Iniciar sesión</button>
+</main>
+
+</section>
+
+<!-- APLICACIÓN PRINCIPAL -->
+<!-- (oculta al inicio) -->
+<div id="app" style="display:none;">
+
+<!-- HEADER + NAVEGACIÓN -->
+<header class="header">
+<h1>LECTORIUM</h1>
+
+<nav class="nav">
+<button data-section="home">Inicio</button>
+<button data-section="library">Biblioteca</button>
+<button data-section="community">Comunidad</button>
+<button data-section="profile">Perfil</button>
+
+<!-- botón modo claro / oscuro -->
+<button id="themeToggle" aria-label="Cambiar modo de color">🌙</button>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+<h2>Mi progreso de lectura</h2>
+<div class="card"></div>
+
+<h2>Novedades de la comunidad</h2>
+<div class="card"></div>
+
+<h2>Recomendados para ti</h2>
+<div class="card"></div>
+</section>
+
+<!-- BIBLIOTECA -->
+<section id="library" style="display:none;">
+
+<!-- pestañas de filtrado -->
+<div class="tabs">
+<button data-status="Leyendo">Leyendo</button>
+<button data-status="Leído">Leídos</button>
+<button data-status="Por leer">Por leer</button>
+</div>
+
+<!-- listado dinámico de libros -->
+<div id="bookList" class="book-list">
+<p>No hay libros todavía 📚</p>
+</div>
+
+<!-- formulario para añadir libros -->
+<div class="card">
+<h3>Añadir nuevo libro</h3>
+
+<input type="text" id="titleInput" placeholder="Título del libro">
+<input type="text" id="authorInput" placeholder="Autor">
+
+<select id="statusInput">
+<option value="Leyendo">Leyendo</option>
+<option value="Leído">Leído</option>
+<option value="Por leer">Por leer</option>
+</select>
+
+<button id="addBookBtn">Añadir libro</button>
+</div>
+
+</section>
+
+<!-- COMUNIDAD -->
+<!-- ===================== -->
+<section id="community" style="display:none;">
+<h2>Comunidad</h2>
+<div class="card"></div>
+</section>
+
+<!-- PERFIL -->
+<section id="profile" style="display:none;">
+<h2>Mi perfil</h2>
+
+<div class="card">
+<p><strong>Usuario:</strong> @delecturasvalacosa</p>
+</div>
+
+<div class="card">
+<p>Estadísticas</p>
+</div>
+</section>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="js/app.js"></script>
+
+</body>
+</html>

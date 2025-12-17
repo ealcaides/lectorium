@@ -1,0 +1,267 @@
+/* RESET GENERAL */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* VARIABLES DE COLOR */
+:root {
+/* colores base */
+--bg: #faf7fb;
+--text: #2b2b2b;
+--card: #ffffff;
+
+/* identidad visual */
+--rosa: #e48acb;
+--morado: #2a1f38;
+--lila: #b58cff;
+--fondo-claro: #f6f0f8;
+--card-claro: #e9ddf1;
+--blanco: #ffffff;
+}
+
+/* BODY */
+body {
+background-color: var(--bg);
+color: var(--text);
+min-height: 100vh;
+}
+
+/* ELEMENTOS BASE */
+.book,
+.stat-card {
+background-color: var(--card);
+}
+
+/* HEADER */
+.header {
+background-color: var(--rosa);
+color: white;
+padding: 1rem;
+text-align: center;
+}
+
+.onboarding-header {
+background-color: var(--rosa);
+}
+
+/* NAVEGACIÓN */
+.nav {
+display: flex;
+justify-content: space-around;
+margin-top: 0.5rem;
+}
+
+.nav button {
+background: none;
+border: none;
+color: white;
+font-size: 0.85rem;
+cursor: pointer;
+}
+
+/* ONBOARDING */
+#onboarding {
+height: 100vh;
+display: flex;
+flex-direction: column;
+position: relative;
+z-index: 1;
+}
+
+.onboarding-content {
+flex: 1;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 2rem;
+position: relative;
+z-index: 2;
+}
+
+.onboarding-content p {
+font-size: 1.1rem;
+margin-bottom: 2rem;
+}
+
+.onboarding-content button {
+background-color: var(--rosa);
+color: white;
+border: none;
+padding: 0.8rem 2rem;
+border-radius: 6px;
+font-size: 1rem;
+cursor: pointer;
+}
+
+/* SECCIONES DE LA APP */
+#app {
+padding-bottom: 2rem;
+}
+
+section {
+padding: 1.2rem;
+}
+
+/* TÍTULOS */
+h2 {
+font-size: 1rem;
+margin-bottom: 0.5rem;
+}
+
+/* CARDS */
+.card {
+background-color: var(--card-claro);
+border-radius: 6px;
+height: 90px;
+margin-bottom: 1.5rem;
+}
+
+/* BIBLIOTECA */
+.tabs {
+display: flex;
+justify-content: space-between;
+margin-bottom: 1rem;
+}
+
+.tabs button {
+flex: 1;
+margin: 0 0.2rem;
+background-color: var(--card-claro);
+border: none;
+padding: 0.5rem;
+font-size: 0.8rem;
+border-radius: 4px;
+cursor: pointer;
+}
+
+#library button {
+width: 100%;
+margin-top: 0.6rem;
+padding: 0.7rem;
+border-radius: 4px;
+border: none;
+background-color: var(--rosa);
+color: white;
+}
+
+/* PERFIL */
+#profile .card {
+height: auto;
+padding: 1rem;
+}
+
+/* LISTA DE LIBROS */
+.book-list {
+margin-bottom: 1rem;
+}
+
+.book {
+background-color: var(--card-claro);
+padding: 0.8rem;
+border-radius: 6px;
+margin-bottom: 0.6rem;
+}
+
+.book h4 {
+font-size: 0.9rem;
+}
+
+.book small {
+opacity: 0.7;
+}
+
+/* FORMULARIOS */
+input,
+select {
+width: 100%;
+padding: 0.6rem;
+margin-bottom: 0.5rem;
+border-radius: 4px;
+border: none;
+}
+
+#addBookBtn {
+background-color: var(--rosa);
+color: white;
+border: none;
+padding: 0.7rem;
+width: 100%;
+border-radius: 4px;
+cursor: pointer;
+}
+
+/* MODO OSCURO */
+/* sobrescribe SOLO colores */
+body.dark {
+background-color: #19162a;
+color: #e8e4ff;
+}
+
+body.dark,
+body.dark p,
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4,
+body.dark span,
+body.dark small {
+color: #e8e4ff;
+}
+
+/* header y navegación */
+body.dark .header,
+body.dark .onboarding-header,
+body.dark .nav {
+background-color: #4b3a78;
+}
+
+body.dark .nav button {
+color: #e8e4ff;
+}
+
+/* secciones principales */
+body.dark section {
+background-color: #2f264d;
+border-radius: 8px;
+margin: 0.5rem;
+}
+
+/* cards y libros */
+body.dark .card,
+body.dark .book,
+body.dark .stat-card {
+background-color: #262040;
+}
+
+/* pestañas y botones */
+body.dark .tabs button,
+body.dark #library button,
+body.dark #addBookBtn,
+body.dark .onboarding-content button {
+background-color: #3f3273;
+color: #e8e4ff;
+}
+
+/* inputs */
+body.dark input,
+body.dark select {
+background-color: #1f1b35;
+color: #e8e4ff;
+border: 1px solid #5a4f8f;
+}
+
+body.dark input::placeholder {
+color: #bdb4e6;
+}
+
+/* RESPONSIVE – ESCRITORIO */
+@media (min-width: 768px) {
+
+#app {
+max-width: 900px;
+marg
